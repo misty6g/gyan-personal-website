@@ -25,7 +25,11 @@ export const portfolioData = {
     resumePdfUrl: "/resume.pdf",
     avatarUrl: "/gyan.jpg",
     about: [
-      "AI & Software Engineering student at RIT building high-performance distributed systems, ML pipelines, and autonomous agent infrastructure."
+      "AI student at RIT building agent systems, ML pipelines, and trading engines. Captain of RIT men's club volleyball."
+    ],
+    heroSkills: [
+      "Python", "Rust", "PyTorch", "TypeScript", "React", "C++", "CUDA", "Docker",
+      "Multi-agent systems", "Computer vision", "SQL", "Redis", "OpenCV", "Kalman filters", "MediaPipe", "FAISS"
     ],
     fullBio: [
       "I am an Artificial Intelligence undergraduate at RIT (Presidential Scholar, Dean's List) with minors in Software Engineering, Applied Statistics, and Math. I am on track to be the first graduate of RIT's Artificial Intelligence degree program.",
@@ -126,6 +130,10 @@ export const portfolioData = {
         }
       ],
       tagline: "F-16 IFG Team / ACA Bay / DoD Secret Clearance",
+      metrics: [
+        { value: 80, suffix: "%", label: "accuracy target hit converting F-16 Technical Orders from SGML to XML" },
+        { value: 0, suffix: "", label: "tickets lost migrating Microsoft Planner to Jira" }
+      ],
       bullets: [
         "Embedded with the F-16 Integrated Fighter Group (IFG) team in an ACA bay, operating under an active U.S. Department of Defense Secret security clearance.",
         "Engineered AI agents and automated conversion scripts to transform F-16 Technical Orders (TOs) from SGML to XML, hitting an 80% automated accuracy target.",
@@ -151,6 +159,11 @@ export const portfolioData = {
         }
       ],
       tagline: "Cloud Operations / Production ETL & Automation Pipelines",
+      metrics: [
+        { value: 4000, suffix: "+", label: "support and incident tickets run through Python pipelines" },
+        { value: 95, suffix: "%", label: "less time spent categorizing tickets by hand" },
+        { text: "4h to 3m", label: "weekly executive reporting prep" }
+      ],
       bullets: [
         "Built Python automation pipelines integrated with REST APIs (Glean, Jira, Squadcast) to process 4,000+ support and incident tickets.",
         "Cut manual categorization time by 95% and improved ticket labeling accuracy +70% compared to manual baseline (validated by a 300-ticket spot-check).",
@@ -232,7 +245,7 @@ export const portfolioData = {
       title: "Model Serve on Kubernetes",
       subtitle: "FastAPI inference, probes, and CPU autoscaling",
       badge: "ML Systems",
-      featured: true,
+      featured: false,
       description: "A scikit-learn digits classifier served with FastAPI, built into a Docker image, and run on a local kind cluster with health probes, resource limits, and a HorizontalPodAutoscaler.",
       highlights: [
         "POST /predict accepts 1-256 images. GET /healthz, /readyz, and /metrics cover liveness, readiness, and counters. Eight pytest tests, and GitHub Actions runs the tests plus the Docker build.",
@@ -251,7 +264,7 @@ export const portfolioData = {
       title: "Agent RAG Observability",
       subtitle: "Flask-docs QA with FAISS, BM25, and tracing",
       badge: "RAG + Tracing",
-      featured: true,
+      featured: false,
       description: "Retrieval-augmented QA over about 33k words of Flask documentation, with FAISS dense search, BM25, hybrid reciprocal-rank fusion, local Qwen generators, and OpenTelemetry spans per request.",
       highlights: [
         "On 30 questions, hybrid retrieval at 100-word chunks reached recall@5 0.967 and MRR@10 0.848. Hybrid matched or beat dense-only MRR at every published chunk size.",
@@ -271,7 +284,7 @@ export const portfolioData = {
       title: "AI Red-Team Harness",
       subtitle: "Prompt-injection eval and adversarial MNIST",
       badge: "ML Security",
-      featured: true,
+      featured: false,
       description: "Seeded harness that measures indirect prompt injection against a local Qwen2.5-1.5B tool-using agent, and FGSM/PGD robustness of a small PyTorch CNN on MNIST.",
       highlights: [
         "With no defense, attack success was 32/100. A tool-call allowlist and a detection pre-filter each recorded 0/100 on this suite. Spotlighting recorded 29/100. Overt injections succeeded 32/50. Subtle ones succeeded 0/50 on this model.",
@@ -325,10 +338,12 @@ export const portfolioData = {
     },
     {
       id: "orbit",
+      image: "/img/project-orbit.jpg",
+      imageAlt: "Abstract render of eleven agent nodes orbiting a central core",
       title: "Orbit",
       subtitle: "Multi-agent student OS on Nebius and Nemotron",
       badge: "Live Demo",
-      featured: false,
+      featured: true,
       description: "Personal student OS built for the Nebius x NVIDIA Global AI Hackathon. Orbit Core routes a turn across specialist domains, stores a per-user profile in Firestore, and asks before it writes to an external system.",
       highlights: [
         "Next.js and TypeScript app with Firebase Auth (email and Google). Nebius and Tavily keys can be pasted in the app, and the Vercel host can supply defaults.",
@@ -346,10 +361,12 @@ export const portfolioData = {
     },
     {
       id: "kalshi-quant",
+      image: "/img/project-kalshi.jpg",
+      imageAlt: "Abstract render of prediction market price curves and probability bands",
       title: "Kalshi Quant & Betting Agent",
       subtitle: "Python and Rust prediction-market agent",
       badge: "Quant Trading System",
-      featured: false,
+      featured: true,
       description: "Kalshi trading agent that estimates event probabilities with Perplexity Sonar and Octagon, compares them with market odds, and can paper-trade, dry-run, or place live orders behind a risk manager.",
       highlights: [
         "Python loop covers market discovery, a weighted ensemble of the two research estimates, an edge check, a kill switch, and a Flask dashboard.",
@@ -403,10 +420,13 @@ export const portfolioData = {
     },
     {
       id: "asl-study-tool",
+      image: "/img/project-asl.jpg",
+      imageAlt: "ASL Study Tool dashboard with a live hand sign demo for the letter W",
+      imagePosition: "0% 0%",
       title: "ASL Study Tool",
       subtitle: "Full-Stack Web Application with In-Browser Computer Vision",
       badge: "Live Production App",
-      featured: false,
+      featured: true,
       description: "Interactive American Sign Language learning platform featuring real-time client-side computer vision that scores hand landmark geometry live through the user's webcam without server latency.",
       highlights: [
         "Engineered 9 core sign decks with 140+ animated flashcards utilizing 3D CSS perspective flips, video streaming, and responsive deck navigation.",
